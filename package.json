@@ -8,6 +8,7 @@
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
+    "test:payments": "deno test --config supabase/functions/deno.json --no-lock --allow-env supabase/functions/stripe-webhook/payment.test.ts",
     "preview": "vite preview"
   },
   "dependencies": {

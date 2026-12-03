@@ -1,4 +1,6 @@
 # Tasks
+- [x] Implement and test signature-verified Stripe webhook with retry-safe order notifications.
+- [ ] Activate Stripe webhook — blocked: external function deployment, SQL migration and Stripe endpoint signing secret must be configured by the owner.
 - [x] Restore the storefront at the main home address.
 - [x] Move the mobile search icon into the mobile menu as Cerca and verify it opens search.
 - [ ] Publish the updated site — blocked: publication approval was declined; await the user's authorization.
