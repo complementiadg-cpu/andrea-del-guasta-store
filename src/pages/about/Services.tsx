@@ -5,6 +5,7 @@ import PageHeader from "../../components/about/PageHeader";
 import ContentSection from "../../components/about/ContentSection";
 import ImageTextBlock from "../../components/about/ImageTextBlock";
 import { Button } from "../../components/ui/button";
+import ServicesImageBanner from "../../components/content/ServicesImageBanner";
 
 const IMG_BASE = "https://res.cloudinary.com/cjgxjyub/image/upload";
 const IMG_PATH =
@@ -54,6 +55,8 @@ const Services = () => {
               </p>
             </div>
           </ContentSection>
+
+          <ServicesImageBanner />
 
           <ContentSection title="Cosa offro">
             <div className="grid md:grid-cols-3 gap-8">
