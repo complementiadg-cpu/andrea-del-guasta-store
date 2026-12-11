@@ -6,6 +6,7 @@ import ContentSection from "../../components/about/ContentSection";
 import ImageTextBlock from "../../components/about/ImageTextBlock";
 import { Button } from "../../components/ui/button";
 import ServicesImageBanner from "../../components/content/ServicesImageBanner";
+import { servicesOfferings } from "../../components/content/services-offerings";
 
 const IMG_BASE = "https://res.cloudinary.com/cjgxjyub/image/upload";
 const IMG_PATH =
@@ -59,34 +60,29 @@ const Services = () => {
           <ServicesImageBanner />
 
           <ContentSection title="Cosa offro">
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="space-y-4">
-                <h3 className="text-lg font-light text-foreground">
-                  Materiali pregiati
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Selezione accurata di materiali di qualità, lavorati con
-                  cura da artigiani toscani per garantire durata e bellezza.
-                </p>
-              </div>
-              <div className="space-y-4">
-                <h3 className="text-lg font-light text-foreground">
-                  Lavorazioni su misura
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Ogni progetto nasce su misura, valorizzando la personalità di
-                  chi lo indossa con dettagli che fanno la differenza.
-                </p>
-              </div>
-              <div className="space-y-4">
-                <h3 className="text-lg font-light text-foreground">
-                  Unicità oltre le tendenze
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Creazioni che interpretano la moda con libertà creativa,
-                  esaltando carattere e identità invece di inseguire il momento.
-                </p>
-              </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+              {servicesOfferings.map((offering) => (
+                <article key={offering.title} className="services-offering relative isolate aspect-[2/3] overflow-hidden">
+                  <img
+                    src={offering.image.src}
+                    srcSet={offering.image.srcSet}
+                    sizes="(min-width: 1024px) calc((100vw - 112px) / 3), (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                  />
+                  <div aria-hidden="true" className="services-offering-shade pointer-events-none absolute inset-0" />
+                  <div className="relative flex h-full flex-col justify-end gap-4 p-6 md:gap-3 md:p-5 lg:gap-4 lg:p-8">
+                    <h3 className="font-serif text-2xl font-normal leading-tight lg:text-3xl">
+                      {offering.title}
+                    </h3>
+                    <p className="text-base font-normal leading-relaxed md:text-sm lg:text-base">
+                      {offering.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
           </ContentSection>
 
