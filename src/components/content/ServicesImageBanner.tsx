@@ -1,14 +1,6 @@
 import { useEffect, useState } from "react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel";
-import metal from "@/assets/home-metal-editorial.webp.asset.json";
-import pearl from "@/assets/home-pearl-editorial.webp.asset.json";
-import stone from "@/assets/home-stone-editorial.webp.asset.json";
-
-const images = [
-  { src: stone.url, alt: "Creazioni della collezione Stone" },
-  { src: pearl.url, alt: "Creazioni della collezione Pearl" },
-  { src: metal.url, alt: "Creazioni della collezione Metal" },
-];
+import { servicesImages as images } from "./services-images";
 
 const ServicesImageBanner = () => {
   const [api, setApi] = useState<CarouselApi>();
@@ -35,7 +27,15 @@ const ServicesImageBanner = () => {
         <CarouselContent className="ml-0">
           {images.map((image, index) => (
             <CarouselItem key={image.src} className="relative aspect-video pl-0" aria-label={`${index + 1} di ${images.length}`}>
-              <img src={image.src} alt={image.alt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+              <img
+                src={image.src}
+                srcSet={image.srcSet}
+                sizes="calc(100vw - 48px)"
+                alt={image.alt}
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover object-center"
+              />
             </CarouselItem>
           ))}
         </CarouselContent>

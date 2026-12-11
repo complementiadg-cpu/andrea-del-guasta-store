@@ -1,6 +1,6 @@
  # Architecture rules
 
-- Keep the Services editorial gallery in its own component using the shared carousel and asset pointers, so its sizing stays independent of the home banner.
+- Keep the Services editorial gallery in its own component using the shared carousel and a separate responsive asset list, so its sizing and media stay independent of the home banner.
 
 - Render the existing storefront at `/` and retain `/dev-home` as a compatible entry point so previous test links continue to work.
 - Keep payment finalization in `supabase/functions/_shared/`; the signed Stripe webhook and browser confirmation must use the same logic to prevent divergent order states and duplicate notifications.
