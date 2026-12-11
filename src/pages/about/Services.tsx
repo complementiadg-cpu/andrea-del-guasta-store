@@ -27,7 +27,7 @@ const Services = () => {
 
           <ContentSection>
             <ImageTextBlock
-              image="https://res.cloudinary.com/cjgxjyub/image/upload/v1785743310/deac642a-2da7-44fd-a263-15a9a5233523-1_all_20232_efp7ec.jpg"
+              image="https://res.cloudinary.com/cjgxjyub/image/upload/v1797002227/1000184022_djniet.jpg"
               imageAlt="Moda artigianale toscana"
               title="L'amore per la moda artigianale toscana"
               content="L'amore per la moda artigianale toscana, espressione autentica di qualità e unicità, guida ogni mia creazione. La Toscana, e in particolare Firenze, sono da sempre terre di eccellenza nel mondo del fashion: grazie a collaborazioni con artigiani del territorio – dalle piccole pelletterie ai laboratori orafi – ogni progetto prende vita con materiali pregiati, lavorazioni su misura e dettagli che fanno la differenza."
