@@ -131,7 +131,7 @@ const Navigation = () => {
             <div
               key={item.name}
               className="relative"
-              onMouseEnter={() => setActiveDropdown(item.name)}
+              onMouseEnter={() => setActiveDropdown(item.submenuItems.length > 0 ? item.name : null)}
               onMouseLeave={() => setActiveDropdown(null)}
             >
               <Link
